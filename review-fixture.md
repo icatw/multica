@@ -9,5 +9,5 @@ exports return HTTP 404.
 
 Acceptance checklist:
 
-- A completed export returns HTTP 201 with the file.
+- A completed export returns HTTP 200 with the file.
 - An unknown export returns HTTP 404.
